@@ -1,0 +1,9 @@
+Copyright (c) 2026 Jonah Schieck @ Triggerdesk
+
+All rights reserved.
+
+The source code and associated files in this repository are protected by copyright. 
+Viewing the code for informational purposes is permitted. 
+Any copying, modification, distribution, publication, or other use of the code—in whole 
+or in part—is strictly prohibited without the prior explicit written permission of the 
+copyright holder.
